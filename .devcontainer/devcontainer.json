@@ -1,0 +1,9 @@
+{
+  "name": "the-intern-testing-devcontainer",
+  "build": {
+    "dockerfile": "../Dockerfile",
+    "target": "dev"
+  },
+  "remoteUser": "dev",
+  "postStartCommand": "git config --global --add safe.directory ${containerWorkspaceFolder}"
+}
